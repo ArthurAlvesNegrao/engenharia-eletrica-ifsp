@@ -5,7 +5,7 @@ Painel interativo para crianças surdas atendidas pela **ACESA Capuava** (Valinh
 **Equipe:** Arthur Alves Negrão, Henrique Romanetto dos Santos, Hugo Victor de Jesus Santos, João Gustavo Marquardt, Paola Camargo Bitteli, Pedro Pineda Rodriguez e Thiago Ferreira Monteiro Lobato
 **Orientação:** Prof. Me. Diego Deotti
 
-**Minha parte:** o [Jogo das Cores](jogo-das-cores/), da placa à montagem, além do apoio nas placas e no planejamento de custos dos outros módulos.
+**Minha parte:** o [Jogo das Cores](jogo-das-cores/), da placa à montagem, as placas no KiCad do Sensor de Força e do piano, e a planilha de custos do grupo.
 
 ![Módulos na IV Mostra de Projetos](imagens/mostra-de-projetos-bancada.jpg)
 
