@@ -2,7 +2,7 @@
 
 Reprodução funcional do experimento em que Heinrich Hertz, em 1887, gerou e detectou ondas eletromagnéticas em laboratório, confirmando o que as equações de Maxwell previam.
 
-Trabalho em grupo da disciplina Eletromagnetismo 1 (IFSP Câmpus Campinas, 2026/2).
+Trabalho em grupo da disciplina Eletromagnetismo 1 (IFSP Câmpus Campinas, 2026/2), com Nicole do Nascimento, Gabriela de Oliveira Nobrega e Davi Keller Gomes Alves Pinto.
 
 ## A ideia
 
@@ -28,4 +28,3 @@ O módulo ZVS gera milhares de volts. Só ligue com a montagem fixa, mantendo di
 - [ ] Relatório em PDF
 - [ ] Fotos da montagem e das placas
 - [ ] Vídeo do teste com a régua
-- [ ] Nomes do grupo
